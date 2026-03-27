@@ -1,0 +1,3 @@
+const CONFIG = {
+    LAST_CRIME_DATE: "2025-09-30T12:00:00",
+};

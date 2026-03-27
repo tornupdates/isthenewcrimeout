@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Torn Crime Release Tracker</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <img
+                src="https://i.ytimg.com/vi/5z59p5MDRGM/maxresdefault.jpg"
+                alt="Torn Logo"
+                class="logo"
+            />
+            <h1>Time Since Last Crime Release</h1>
+
+            <div id="timer" class="timer">
+                <div class="time-block">
+                    <span id="months">0</span>
+                    <div class="label">Months</div>
+                </div>
+                <div class="time-block">
+                    <span id="days">0</span>
+                    <div class="label">Days</div>
+                </div>
+                <div class="time-block">
+                    <span id="hours">0</span>
+                    <div class="label">Hours</div>
+                </div>
+            </div>
+
+            <div id="joke-container" class="hidden">
+                <p class="warning-text">It has been over 3 months!</p>
+                <a
+                    href="https://youtu.be/hvL1339luv0"
+                    target="_blank"
+                    class="rickroll-btn"
+                >
+                    The time has come - click here for the latest update on the
+                    brand new crime
+                </a>
+            </div>
+        </div>
+
+        <script src="config.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
